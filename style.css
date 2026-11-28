@@ -1,0 +1,104 @@
+        #boxstarter{
+             margin-left: 65px;
+            border: #344b3c;
+            border: 1px solid #647C61;
+            background-color: #647C61;
+            color: antiquewhite;
+            margin-right: 1285px;
+            padding: 10px;
+            border-radius: 20px;
+        }
+        #boxmain{
+             margin-left: 65px;
+            border: #344b3c;
+            border: 1px solid #647C61;
+            background-color: #647C61;
+            color: antiquewhite;
+            margin-right: 1290px;
+            padding: 10px;
+            border-radius: 20px;
+        }
+        
+        #boxdesserts{
+            margin-left: 65px;
+            border: #344b3c;
+            border: 1px solid #647C61;
+            background-color: #647C61;
+            color: antiquewhite;
+            margin-right: 1332px;
+            padding: 10px;
+            border-radius: 20px;
+        }
+
+        #boxaboutus{
+            text-align: center;
+            color: #344b3c;
+            border: 1px solid #647C61;
+            margin-left: 630px;
+            margin-right: 630px;
+            border-radius: 30px;
+            background-color: #344b3c;
+            color: antiquewhite;
+            padding: 5px;
+            
+        }
+        #contactus{
+            text-align: center;
+            color: #344b3c;
+            border: 1px solid #647C61;
+            margin-left: 630px;
+            margin-right: 630px;
+            border-radius: 30px;
+            background-color: #344b3c;
+            color: antiquewhite;
+            padding: 10px;
+            font-size: xx-large;
+        }
+        
+
+        .starters{
+            border: 1px solid #647C61;
+            width: 400px;
+            font-size: large;
+            margin: 10px;
+            background-color: #F7F4EC;
+            padding: 5px;
+            border-radius: 20px;
+            
+            
+
+    
+        }
+        #Starters{
+
+            justify-content: center;
+
+        }
+
+        #Main {
+
+            justify-content: center;
+        }
+
+        #Dessert{
+
+            justify-content: center;
+        }
+        .main {
+            border: 1px solid #647C61;
+            width: 400px;
+            font-size: large;
+            margin: 10px;
+            background-color: #F7F4EC;
+            padding: 5px;
+            border-radius: 20px;
+        }
+        .dessert{
+            border: 1px solid #647C61;
+            width: 400px;
+            font-size: large;
+            margin: 10px;
+            background-color:#F7F4EC;
+            padding: 5px;
+            border-radius: 20px;
+        }

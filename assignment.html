@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurent Brands</title>
+    <link rel="icon" href="./images/icon.jpg">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+          ul li{
+            list-style: none;
+        }
+         ul li a{
+            text-decoration: none;
+        }
+         nav ul li a button{
+
+           padding: 10px;
+            border-radius:15px;
+            background-color: #647C61;
+            color: antiquewhite;
+        }
+
+
+        
+        
+        #headerleft{
+         margin-top: -10px;
+         
+        }
+        #headerleft p{
+            margin-top: -20px;
+            width: 300px;color: #647C61;
+            margin-left: 35px;
+            font-size: medium;
+        }
+        .headerright{
+
+            display: flex;
+            gap: 40px;
+            font-size: large;
+        }
+        #heading1{
+         
+            width: 250px;
+            display: inline-block;
+            color: #344b3c;
+            font-weight: 1000;
+            
+
+        }
+
+        
+        .header{
+           display: flex;
+           justify-content: space-between;
+           
+        }
+        aside div p{
+
+            color: #647C61;
+            font-size: large;
+        }
+
+        #menu{
+            text-align: center;
+            color: #F7F4EC;
+            border: 1px solid #647C61;
+            margin-left: 600px;
+            margin-right: 600px;
+            border-radius: 30px;
+            background-color:#647C61;
+            color: antiquewhite;
+            padding: 5px;
+            
+
+        }
+
+        .about{
+           display: flex;
+           align-items: center;
+           gap: 30px; 
+           padding: 20px;
+      }
+
+        .about img {
+        
+          border-radius: 20px;
+      }
+
+        .background{
+            background-color: #F7F4EC;
+        }
+
+         section img{
+
+            border-radius: 20%;
+        }
+        section article h3{
+            color: #344b3c;
+        }
+        #aboutus{
+            border: 1px solid #647C61; 
+            border-radius: 20px;
+             margin-left: 60px; 
+             margin-right: 60px;
+             padding-left: 14px;
+             padding-bottom: 5px;
+
+        }
+        #aboutus h3,h5,strong{
+            color:#344b3c;
+        }
+        .formborder{
+
+            border: 1px solid #647C61;
+            padding: 20px;
+            margin-left: 60px;
+            margin-right: 60px;
+            border-radius: 20px;
+        }
+        .formborder p{
+            color: #344b3c;
+            font-size: large;
+        }
+        
+        input ,select ,textarea{
+            width: 50%;
+            padding: 10px;
+            color: #647C61;
+            
+        }
+
+        article form button{
+            padding: 10px;
+            border-radius:15px;
+            background-color: #647C61;
+            color: antiquewhite;
+        }
+        .footerall{
+            background-color: #b4ceb0;
+            
+        }
+        footer hr{
+            color: #647C61;
+        }
+        .footer1{
+            color:#344b3c;
+        }
+        .footer2{
+            color: #344b3c;
+        }
+        #footer3{
+            color: #344b3c;
+            padding-top: 10px;
+            padding-bottom: 15px;
+        }
+
+    
+        </style>
+
+</head>
+<body class="background">
+
+    <header class="header">
+       
+        <div id="headerleft">
+        
+        <img src="./images/biryani logo.avif" alt="briyani image"
+        width="30px" height="22px">
+        <h1 id="heading1">The Food Aroma</h1>
+        <p>Where Every Aroma Tells a Story</p>
+        </div>
+    
+       
+         <nav>
+            <ul class="headerright">
+                <li>
+                    <a href="#Menu">
+
+                        <button type="button">Menu</button>
+                    </a>
+                        
+                </li>
+                <li>
+                    <a href="#About us">
+                        <button type="button">About us</button>
+                    </a>
+                </li>
+                <li>
+                    <a href="#Contact">
+                        <button type="button">Contact</button>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        
+    </header>
+
+     <main id="Menu">
+  <section>
+
+       <article  class="about">
+        <div>
+        <img src="./images/mainimage.jpg" alt="biryani image">
+        </div>
+
+        
+        
+
+        <aside>
+
+        <div>
+        <h2 style="color: #344b3c;">Welcome to our restaurant</h2>
+        <h2 style="color: #344b3c;">The Food Aroma</h2>
+        <h4 style="color: #647C61;">Where Every Aroma Tells a Story!</h4>
+        <p>At The Food Aroma, we believe that great food brings people together. Our restaurant
+         is a place where delicious flavors, fresh ingredients, and warm hospitality come together
+         to create unforgettable dining Experinces.</p>
+        <p>From traditional favorites to mouth-watering
+         specialties, every dish is prepared with love, care, and passion. Our goal is to serve
+        tasty food that makes every visit special.</p>
+        <p>Come hungry, leave happy! Experience the taste of happiness at The Food Aroma.</p>
+
+    </div>
+    
+
+        </aside>
+        </article>
+    
+        <h1 id="menu"> Explore Our Menu</h1>
+       
+        <h2 id="boxstarter"> Our Starters</h2>
+    </section>
+
+
+        <section id="Starters" style="display: flex;">
+            <article class="starters">
+                
+                
+           <img src="./images/starter 1.jpg" alt="chicken lollypop logo" width="400px" height="300px">
+            <h3>chicken lollypop</h3>
+             <p>Frenched chicken winglets shaped into a lollypop, battered, and fried
+             until crispy—a major crowd-pleaser for parties.</p>
+             <p>₹499</p>
+             </article>
+
+            <article class="starters">
+                <img src="./images/starter 2.jpg" alt="chilli chicken logo" width="400px" height="300px">
+                <h3>chilli chicken</h3>
+                 <p>An Indo-Chinese favorite featuring crisp-fried chicken tossed in 
+                    a bold, savory, and slightly sweet soy-chili sauce.</p>
+                    <p>₹399</p>
+                
+            </article>
+
+             <article class="starters">
+               <img src="./images/starter 3.jpg" alt="prawns logo" width="400px" height="300px">
+               <h3>Prawns Ghee Roast</h3>
+               <p>
+                Rich, coastally inspired options featuring butter- or ghee-roasted
+                 prawns or crispy prawns coated in a tangy-spicy mayo sauce. 
+               </p>
+               <p>₹499</p>
+            </article>
+        </section>
+
+     </main>
+
+       <main>
+        
+        <h2 id="boxmain">Main course</h2>
+        <section id="Main"  style="display: flex;">
+            <article class="main">
+                
+                
+             <img src="./images/main course 1.avif" alt="biryani image"width="400px" height="300px">
+            <h3>Chicken Dum biryani</h3>
+             <p>Aromatic basmati rice cooked with juicy chicken, rich spices, and traditional flavours.</p>
+             <p>₹499</p>
+             </article>
+
+            <article class="main">
+                <img src="./images/main course 2.webp" alt="panneer image"width="400px" height="300px">
+                <h3>panneer tikka masala</h3>
+                 <p>Soft paneer cubes simmered in creamy tomato gravy with delicious Indian spices.</p>
+                    <p>₹599</p>
+                
+            </article>
+
+             <article class="main">
+                <img src="./images/main course 3.webp" alt="gongura iamge"width="400px" height="300px">
+                <h3>Gongura mutton fry</h3>
+               <p>
+               Tender mutton cooked with tangy gongura leaves, spicy masala, and authentic Andhra flavours.
+               </p>
+               <p>₹699</p>
+            </article>
+        </section>
+
+     </main>
+     
+        <main>
+        <h2 id="boxdesserts"> Desserts</h2>
+        <section id="Dessert"  style="display: flex;">
+            <article class="dessert">
+                
+                
+             <img src="./images/dessert 1.jpg" alt="gulab jamun image"width="400px" height="300px">
+            <h3>Gulab jamun</h3>
+             <p>Soft, golden dumplings soaked in sweet sugar syrup, offering a delicious
+                 melt-in-your-mouth traditional Indian dessert.</p>
+             <p>₹100</p>
+             </article>
+
+            <article class="dessert">
+                <img src="./images/dessert 2.jpg" alt="sweet image"width="400px" height="300px">
+                <h3>Double ka meetha</h3>
+                 <p>A rich Hyderabadi dessert made with fried bread, creamy milk, sugar syrup, nuts, 
+                    and aromatic flavours.</p>
+                    <p>₹120</p>
+                
+            </article>
+
+             <article class="dessert">
+                <img src="./images/dessert 3.jpg" alt="dessert image" width="400px" height="300px">
+                <h3>Black forest cake</h3>
+               <p>
+                Delicious chocolate sponge layered with whipped cream, cherries, 
+                and chocolate shavings for a delightful treat.
+               </p>
+               <p>₹150</p>
+            </article>
+        </section>
+
+     </main>
+     
+        
+     <section id="About us">
+     <h1 id="boxaboutus">About us</h1>
+
+        <div id="aboutus">
+        <p>Here is a beautiful and short restaurant description and 
+            brand story for your restaurant The Food Aroma. ❤️</p>
+
+          <h3>🍽️ The Food Aroma - Restaurant Description</h3>
+          <h5>"Where Every Aroma Tells a Story!"</h5>
+
+          <p>The Food Aroma is a place where delicious flavours, delightful aromas,
+             and unforgettable memories come together. We believe food is not just
+             about satisfying hunger; it's about bringing people together, 
+             sharing happiness, and creating special moments. From freshly prepared dishes to
+             mouth-watering flavours, every meal is made with love, passion, and quality ingredients.</p>
+       
+          <h3>Our Story - The Food Aroma</h3>
+          <p>The Food Aroma was born from a simple love for food and a passion for bringing people together.
+             We believe that every dish has a story, every flavour creates a memory, and every aroma makes
+             a moment special.Our journey began with a dream of creating a place where people could enjoy
+             delicious food, feel at home, and experience the joy of great dining. With a commitment to 
+             freshness, taste, and quality, we bring you meals that are prepared with care and served with love.</p>
+          
+             <strong>At The Food Aroma, we don't just serve food; we serve happiness on every plate!</strong>
+             </div>
+     </section>
+     
+    
+<section id="Contact"  style="text-align: center;">
+    
+ <h2 id="contactus">Contact</h2>
+<article class="formborder">
+    <p>We would love to hear from you!</p>
+ 
+    <form class="form" action="./form.html" method="get">
+
+        <label for="Name">Your Name:</label><br>
+        <input type="text" id="Name" placeholder="Enter your name" required>
+        <br><br>
+
+        <label for="email id">Email Address:</label><br>
+        <input type="email" id="email id" placeholder="Enter your email" required>
+        <br><br>
+
+        <label for="Number">Phone Number:</label><br>
+        <input type="number" id="Number" placeholder="Enter your phone number">
+        <br><br>
+
+        <label for="feedback">Subject:</label><br>
+        <select name="feedback" id="feedback">
+            <option value="#Food Feedback">Food Feedback</option>
+            <option value="#Complains">Complains</option>
+        </select>
+        <br><br>
+
+        <label for="message">Your Message:</label><br>
+        <textarea name="message" id="message" rows="5" cols="30"
+        placeholder="Write your message here"></textarea>
+        <br><br>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+    </article>
+    
+
+       
+     </section>
+     <hr style="color: #647C61;">
+
+     <footer class="footerall">
+        <div style="text-align: center;">
+        
+        <div  class="footer1">
+        <h2>The Food Aroma</h2>
+        <p>Where Every Aroma Tells a story</p>
+        <p>Delicious flavours, fresh ingredients, and unforgettable memories. Every bite is made with love!</p>
+        </div>
+         
+        <hr>
+
+        <div class="footer2">
+            <h3>Quick links</h3>
+            <ul >
+            
+                <li>
+                    <a href="#Menu">Menu</a>
+                </li>
+                <li>
+                    <a href="#About us">About us</a>
+                </li>
+                <li>
+                    <a href="#Contact ">Contact</a>
+                </li>
+            </ul>
+        </div>
+        <hr>
+        <div id="footer3">
+            @2026 The Food Aroma.All Rights Reserved
+        </div>
+        </div>
+
+     </footer>
+</body>
+</html>
